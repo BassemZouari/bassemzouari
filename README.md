@@ -1,34 +1,9 @@
-Computer Science student focused on systems-level engineering, computer architecture, operating systems, and distributed systems.
+## About me
 
-I care about understanding computing systems from first principles — from CPU execution and memory behavior to concurrency, networking, databases, and large-scale distributed infrastructure.
+I'm a Computer Science student at TU Darmstadt, interested in software engineering and how computing systems work under the hood.
 
-My interests include:
-- computer architecture & performance
-- operating systems & concurrency
-- systems programming in C/C++
-- networking & distributed systems
-- databases and storage systems
-- observability, reliability, and scalability
+I'm particularly interested in operating systems, computer architecture, systems programming, concurrency, networking, and distributed systems.
 
----
+I enjoy understanding how things work, not just how to use them. That includes looking at what's happening behind abstractions, why certain design decisions were made, and where things can go wrong.
 
-## Engineering Philosophy
-
-I value:
-- correctness over shortcuts
-- maintainability over cleverness
-- understanding over memorization
-- observability over guesswork
-
-I am especially interested in:
-- how abstractions are implemented,
-- where they leak or fail,
-- and which trade-offs shape real production systems.
-
----
-
-## Long-Term Goal
-
-Develop rigorous engineering judgment across the major layers of computing systems:
-
-hardware → operating systems → runtimes → databases → networks → distributed systems.
+Currently, I'm building a stronger foundation in C/C++, operating systems, and systems-level software development.
