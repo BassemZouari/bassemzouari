@@ -2,9 +2,11 @@
 
 # Software & systems engineering
 
-I'm a B.Sc. computer science student and university tutor at TU Darmstadt, where I teach software engineering. I build developer tools and automation software, with an emphasis on reliability, clear interfaces and reproducible testing.
+I build developer tools and automation software, with an emphasis on reliability, clear interfaces and reproducible testing.
 
-In my studies, I focus on operating systems, computer architecture, programming languages, concurrency, networking and distributed systems. I enjoy understanding how software works, where it fails and how its behavior can be verified.
+My teaching experience at TU Darmstadt spans seven computer science courses: digital design, algorithms and data structures, general computer science II, computer systems security, computer organization, software engineering, and compiler construction.
+
+My technical interests include operating systems, computer architecture, programming languages, concurrency, networking and distributed systems. I enjoy understanding how software works, where it fails and how its behavior can be verified.
 
 ## Selected engineering projects
 
@@ -28,7 +30,7 @@ A browser extension that automatically continues ChatGPT conversations, with con
 
 ## Computer science notes (in German)
 
-LaTeX study summaries from my degree: [compiler construction](https://github.com/bassemzouari/compiler-construction-lecture-summary), [computer networks](https://github.com/bassemzouari/computer-networks-summary), [computer security](https://github.com/bassemzouari/computer-security-lecture-summary), [software engineering](https://github.com/bassemzouari/software-engineering-lecture-summary), [artificial intelligence](https://github.com/bassemzouari/artificial-intelligence-lecture-summary) and [serious games](https://github.com/bassemzouari/serious-games-lecture-summary).
+LaTeX study summaries from TU Darmstadt: [compiler construction](https://github.com/bassemzouari/compiler-construction-lecture-summary), [computer networks](https://github.com/bassemzouari/computer-networks-summary), [computer security](https://github.com/bassemzouari/computer-security-lecture-summary), [software engineering](https://github.com/bassemzouari/software-engineering-lecture-summary), [artificial intelligence](https://github.com/bassemzouari/artificial-intelligence-lecture-summary) and [serious games](https://github.com/bassemzouari/serious-games-lecture-summary).
 
 ---
 
