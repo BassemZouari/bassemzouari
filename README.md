@@ -12,6 +12,8 @@ My technical interests include operating systems, computer architecture, program
 
 The following projects are development previews. Each repository documents supported environments, testing and known limitations.
 
+[Engineering demonstrations and reproducible verification](demos/README.md) — synthetic workflows, build receipts and CI evidence for the selected projects.
+
 **[AI-First Filesystem](https://github.com/bassemzouari/AI-First-Filesystem)** (Python, Git, Windows)
 
 A read-only CLI that maps local repositories and Git worktrees and provides structured workspace context for developers and coding agents, without third-party runtime dependencies.
