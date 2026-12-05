@@ -1,3 +1,5 @@
+![Bassem Zouari - design, build, verify](assets/brand/profile-banner.png)
+
 # Software & systems engineering
 
 I'm a B.Sc. computer science student and university tutor at TU Darmstadt, where I teach software engineering. I build developer tools and automation software, with an emphasis on reliability, clear interfaces and reproducible testing.

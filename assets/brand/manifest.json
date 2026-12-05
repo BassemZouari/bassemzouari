@@ -1,0 +1,38 @@
+[
+  {
+    "repo": "bassemzouari",
+    "file": "bassemzouari.png",
+    "bytes": 40649,
+    "sha256": "ce64373282251ddc036184784dd1b820493ce49a08ab62ed365754b38a490c86"
+  },
+  {
+    "repo": "AI-First-Filesystem",
+    "file": "AI-First-Filesystem.png",
+    "bytes": 42836,
+    "sha256": "44add6c00ea85c85aafcfbbb67d6613ed892823383ff3724564e3759fb6f5b65"
+  },
+  {
+    "repo": "ExtensionOps-Public",
+    "file": "ExtensionOps-Public.png",
+    "bytes": 42772,
+    "sha256": "9b5598fce28974aff1e95022ebfcbf84387e89c73d92525b591e0a4119b70ded"
+  },
+  {
+    "repo": "ChatArchive",
+    "file": "ChatArchive.png",
+    "bytes": 41173,
+    "sha256": "4d78656a27ce4f64540fb4a7676622a544880af6fca3b9ffd7539ae292b136df"
+  },
+  {
+    "repo": "ConversationRelay",
+    "file": "ConversationRelay.png",
+    "bytes": 42959,
+    "sha256": "734c8fb00f3ecca9413e9c8116bef81362a9c12223d5509a595ab389dc6db80a"
+  },
+  {
+    "repo": "bassemzouari",
+    "file": "profile-banner.png",
+    "bytes": 24173,
+    "sha256": "9e5ae625f309fd537b284292af1b0b1689137b1885a38f430725019d81d052b8"
+  }
+]
