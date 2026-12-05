@@ -4,7 +4,7 @@
 
 I build developer tools and automation software, with an emphasis on reliability, clear interfaces and reproducible testing.
 
-My teaching experience at TU Darmstadt spans seven computer science courses: digital design, algorithms and data structures, general computer science II, computer systems security, computer organization, software engineering, and compiler construction.
+Alongside my engineering projects, I have worked as a university tutor at TU Darmstadt across seven computer science courses, including Software Engineering, Compiler Construction, Computer Organization, Algorithms and Data Structures, Computer Systems Security, Digital Design, and General Computer Science II.
 
 My technical interests include operating systems, computer architecture, programming languages, concurrency, networking and distributed systems. I enjoy understanding how software works, where it fails and how its behavior can be verified.
 
