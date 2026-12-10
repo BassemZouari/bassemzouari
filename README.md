@@ -45,8 +45,6 @@ University tutor at TU Darmstadt across software engineering, compiler construct
 
 My interests span operating systems, computer architecture, programming languages, concurrency, networking and distributed systems.
 
-**Study notes (German):** [Compilers](https://github.com/bassemzouari/compiler-construction-lecture-summary) · [Networks](https://github.com/bassemzouari/computer-networks-summary) · [Security](https://github.com/bassemzouari/computer-security-lecture-summary) · [Software Engineering](https://github.com/bassemzouari/software-engineering-lecture-summary) · [AI](https://github.com/bassemzouari/artificial-intelligence-lecture-summary) · [Serious Games](https://github.com/bassemzouari/serious-games-lecture-summary)
-
 ---
 
 Open to software engineering internships and working-student opportunities in systems software and developer tooling.
