@@ -1,39 +1,52 @@
-![Bassem Zouari - design, build, verify](assets/brand/profile-banner.png)
+# Bassem Zouari
 
-# Software & systems engineering
+**Software & systems engineering · Developer tooling · Reliable automation**
 
-I build developer tools and automation software, with an emphasis on reliability, clear interfaces and reproducible testing.
+I build tools that make software behavior observable, deployments recoverable, and local data verifiable. My work combines operating-system interfaces, structured data and automation with explicit failure handling and reproducible testing.
 
-Alongside my engineering projects, I have worked as a university tutor at TU Darmstadt across seven computer science courses, including Software Engineering, Compiler Construction, Computer Organization, Algorithms and Data Structures, Computer Systems Security, Digital Design, and General Computer Science II.
+## Selected projects
 
-My technical interests include operating systems, computer architecture, programming languages, concurrency, networking and distributed systems. I enjoy understanding how software works, where it fails and how its behavior can be verified.
+### [ExtensionOps](https://github.com/bassemzouari/ExtensionOps)
+Staged deployment for unpacked Microsoft Edge extensions, with native messaging to verify the active service worker and journaled activation and rollback.
 
-## Selected engineering projects
+*Python, C#, JavaScript*
 
-The following projects are development previews. Each repository documents supported environments, testing and known limitations.
+### [PCDiagnostics](https://github.com/bassemzouari/PCDiagnostics)
+Read-only Windows diagnostics with structured JSON reports, bounded provider execution using Windows Job Objects, and explicit partial-failure states.
 
-[Engineering demonstrations and reproducible verification](demos/README.md) — synthetic workflows, build receipts and CI evidence for the selected projects.
+*PowerShell, C#*
 
-**[AI-First Filesystem](https://github.com/bassemzouari/AI-First-Filesystem)** (Python, Git, Windows)
+### [AI-First Filesystem](https://github.com/bassemzouari/AI-First-Filesystem)
+Read-only workspace discovery for developers and coding agents. Resolves repository and worktree identity using native Git metadata, with reproducible Python zipapp builds.
 
-A read-only CLI that maps local repositories and Git worktrees and provides structured workspace context for developers and coding agents, without third-party runtime dependencies.
+*Python, Git*
 
-**[ExtensionOps](https://github.com/bassemzouari/ExtensionOps-Public)** (Python, Chromium, Windows)
+### [ChatArchive](https://github.com/bassemzouari/ChatArchive)
+An offline conversation archive that imports ChatGPT exports, preserves source evidence, checks archive records against it, and supports local search and export. Independently maintained continuation of [ChatGPTExporter](https://github.com/siraht/ChatGPTExporter).
 
-A tool for deploying unpacked browser extensions, verifying the active runtime and restoring the previous build when activation fails.
+*TypeScript, Node.js*
 
-**[ChatArchive](https://github.com/bassemzouari/ChatArchive)** (TypeScript, Node.js)
+### [MoodleBridge](https://github.com/bassemzouari/MoodleBridge)
+Read-only Moodle access through a Python CLI and MCP server, covering deadlines, grades, course content and file synchronization.
 
-An independently maintained continuation of [ChatGPTExporter](https://github.com/siraht/ChatGPTExporter), focused on local conversation import, archival validation and reproducible offline processing.
+*Python, Moodle Web Services, MCP*
 
-**[Conversation Relay](https://github.com/bassemzouari/ConversationRelay)** (JavaScript, Chromium)
+[Engineering demonstrations](demos/README.md) — reproducible examples and historical qualification evidence.
 
-A browser extension that automatically continues ChatGPT conversations, with configurable stopping conditions, send limits and duplicate-send protection.
+## More tools
 
-## Computer science notes (in German)
+- [AgentDesktop](https://github.com/bassemzouari/AgentDesktop) — launcher for compatible executables on a separate Win32 desktop, with Job Objects for process lifecycle management.
+- [AgentNotifier](https://github.com/bassemzouari/AgentNotifier) — local lifecycle notifications and task-state tracking for coding agents.
+- [Conversation Relay](https://github.com/bassemzouari/ConversationRelay) — bounded browser automation for continuing ChatGPT conversations.
 
-LaTeX study summaries from TU Darmstadt: [compiler construction](https://github.com/bassemzouari/compiler-construction-lecture-summary), [computer networks](https://github.com/bassemzouari/computer-networks-summary), [computer security](https://github.com/bassemzouari/computer-security-lecture-summary), [software engineering](https://github.com/bassemzouari/software-engineering-lecture-summary), [artificial intelligence](https://github.com/bassemzouari/artificial-intelligence-lecture-summary) and [serious games](https://github.com/bassemzouari/serious-games-lecture-summary).
+## Computer science & teaching
+
+University tutor at TU Darmstadt across software engineering, compiler construction, computer organization, algorithms and data structures, computer systems security, digital design, and general computer science II.
+
+My interests span operating systems, computer architecture, programming languages, concurrency, networking and distributed systems.
+
+**Study notes (German):** [Compilers](https://github.com/bassemzouari/compiler-construction-lecture-summary) · [Networks](https://github.com/bassemzouari/computer-networks-summary) · [Security](https://github.com/bassemzouari/computer-security-lecture-summary) · [Software Engineering](https://github.com/bassemzouari/software-engineering-lecture-summary) · [AI](https://github.com/bassemzouari/artificial-intelligence-lecture-summary) · [Serious Games](https://github.com/bassemzouari/serious-games-lecture-summary)
 
 ---
 
-Open to software engineering internships and working-student opportunities, particularly in systems software and developer tooling.
+Open to software engineering internships and working-student opportunities in systems software and developer tooling.
