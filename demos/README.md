@@ -38,7 +38,7 @@ The audit returned exit code 0, status no_new_drift_observed, one configured ide
 
 **Scenario:** a disposable Edge integration validates staged activation, recovery and subsequent deployment.
 
-Source: [87b6118](https://github.com/bassemzouari/ExtensionOps-Public/tree/87b61189aaa6fc7aa0f0b8c61b1ee9132a7f0df4) · [Hosted Windows CI evidence](https://github.com/bassemzouari/ExtensionOps-Public/actions/runs/47536057865) · [Architecture](https://github.com/bassemzouari/ExtensionOps-Public/blob/main/docs/architecture.md)
+Source: [87b6118](https://github.com/BassemZouari/ExtensionOps/tree/87b61189aaa6fc7aa0f0b8c61b1ee9132a7f0df4) · [Hosted Windows CI evidence](https://github.com/BassemZouari/ExtensionOps/actions/runs/47536057865) · [Architecture](https://github.com/BassemZouari/ExtensionOps/blob/main/docs/architecture.md)
 
 The linked run completed successfully. Selected actual CI step outcomes:
 
@@ -51,7 +51,7 @@ The linked run completed successfully. Selected actual CI step outcomes:
 | Shared runtime state upgrade and rollback | Success |
 | Recover rejected migration with compatible fallback | Success |
 
-The [transactional integration fixture](https://github.com/bassemzouari/ExtensionOps-Public/blob/87b61189aaa6fc7aa0f0b8c61b1ee9132a7f0df4/tests/e2e/transactional_deployment.py) checks verified commits, recovery completion and worker behavior using disposable state. Reproduce in a dedicated Windows environment using the prerequisites and sequence in the [pinned CI workflow](https://github.com/bassemzouari/ExtensionOps-Public/blob/87b61189aaa6fc7aa0f0b8c61b1ee9132a7f0df4/.github/workflows/ci.yml).
+The [transactional integration fixture](https://github.com/BassemZouari/ExtensionOps/blob/87b61189aaa6fc7aa0f0b8c61b1ee9132a7f0df4/tests/e2e/transactional_deployment.py) checks verified commits, recovery completion and worker behavior using disposable state. Reproduce in a dedicated Windows environment using the prerequisites and sequence in the [pinned CI workflow](https://github.com/BassemZouari/ExtensionOps/blob/87b61189aaa6fc7aa0f0b8c61b1ee9132a7f0df4/.github/workflows/ci.yml).
 
 **What this demonstrates:** integration evidence for a specific tested configuration, not a fresh local deployment, a guarantee for every browser configuration, or broad release qualification.
 

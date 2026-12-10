@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="100" viewBox="0 0 640 100" role="img">
+  <title>Observe, verify, recover</title>
+  <rect x="1" y="1" width="638" height="98" rx="10" fill="#111923" stroke="#40566D" stroke-width="2"/>
+  <path d="M25 14H615 M25 26H615 M25 86H615" stroke="#25374A" fill="none"/>
+  <path d="M66 26H574" stroke="#40566D" stroke-width="2" fill="none"/>
+  <g fill="#7DD3FC"><circle cx="107" cy="26" r="5"/><circle cx="320" cy="26" r="5"/><circle cx="533" cy="26" r="5"/></g>
+  <g fill="#F0F6FC" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="middle">
+    <text x="107" y="68">Observe</text>
+    <text x="320" y="68">Verify</text>
+    <text x="533" y="68">Recover</text>
+  </g>
+</svg>
