@@ -22,7 +22,7 @@ Read-only workspace discovery for developers and coding agents. Resolves reposit
 *Python, Git*
 
 ### [ChatArchive](https://github.com/bassemzouari/ChatArchive)
-An offline conversation archive that imports ChatGPT exports, preserves source evidence, checks archive records against it, and supports local search and export. Independently maintained continuation of [ChatGPTExporter](https://github.com/siraht/ChatGPTExporter).
+Local-first archiving for ChatGPT conversations, with evidence-preserving imports, integrity verification, indexed search and export, and read-only MCP access.
 
 *TypeScript, Node.js*
 
