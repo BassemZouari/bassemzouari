@@ -34,6 +34,18 @@ Python · Git · [Releases](https://github.com/BassemZouari/AI-First-Filesystem/
 
 [**Engineering demonstrations**](demos/README.md) — reproducible examples and qualification evidence.
 
+## Selected upstream contributions
+
+**[Codex ACP / ACPX](https://github.com/agentclientprotocol/codex-acp/issues/647#issuecomment-7576382344)** — Investigated provider errors reported as successful agent completions; prepared a compatibility-preserving candidate repair with real-process regression tests.
+
+**[MCPorter](https://github.com/openclaw/mcporter/issues/547)** — Reproduced masked HTTP access-denial diagnostics and developed a tested candidate repair. Upstream automated review confirmed the defect.
+
+**[GitHub Traffic Tracker](https://github.com/djdarcy/github-traffic-tracker/pull/83)** — Open pull request correcting CI checkout-counting estimates, with baseline-comparative regression tests.
+
+**[Desktop Commander](https://github.com/wonderwhy-er/DesktopCommanderMCP/issues/1100#issuecomment-7576484562)** — Investigated Windows process ownership and session-affinity failures; verified recovery and evaluated a lifecycle guard.
+
+[**Upstream contribution portfolio**](contributions/README.md) — technical evidence, validation and current disposition.
+
 ## Other developer tools
 
 - [AgentDesktop](https://github.com/BassemZouari/AgentDesktop) — Private Win32 desktop execution for compatible executables, with process lifecycle management.

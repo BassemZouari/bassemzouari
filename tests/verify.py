@@ -26,7 +26,7 @@ def check():
         assert len(data) < 1_000_000, name
     assert names == {p.name for p in BRAND.glob("*.png")}, "Untracked branding image"
     local = external = 0
-    for doc in (ROOT / "README.md", ROOT / "demos" / "README.md", BRAND / "README.md"):
+    for doc in (ROOT / "README.md", ROOT / "demos" / "README.md", ROOT / "contributions" / "README.md", BRAND / "README.md"):
         contents = doc.read_text(encoding="utf-8")
         for destination in re.findall(r"\[[^\]\n]*\]\(([^)\s]+)\)", contents):
             url = urlsplit(destination)
